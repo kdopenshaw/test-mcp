@@ -1,0 +1,19 @@
+{
+  "name": "hello-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "hello-mcp": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod 755 build/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.0",
+    "typescript": "^5.9.3"
+  }
+}
